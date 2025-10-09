@@ -41,7 +41,7 @@ print("4. Медиана количества промопериодов на о
 
 #SQL
 with engine.connect() as con:
-    # 0️⃣ создаём временное представление (работает в рамках одного соединения)
+    # 0 создаём временное представление (работает в рамках одного соединения)
     con.execute(text("""
         CREATE TEMP VIEW supermarket_sales AS
         SELECT s.store_id, s.period_id, s.sales_volume
